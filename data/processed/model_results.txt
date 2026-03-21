@@ -1,0 +1,19 @@
+
+MODEL RESULTS SUMMARY
+=====================
+Linear Regression Score: 0.0044
+Random Forest Score: 0.3968
+
+Feature Importance:
+1. fx_change_rate: 37.5%
+2. Per capita GNI: 12.5%
+3. trade_balance: 11.3%
+4. Agriculture: 8.7%
+5. Manufacturing: 8.6%
+6. Govt consumption: 7.6%
+7. Gross capital formation: 7.6%
+8. Final consumption: 6.2%
+
+Key Finding:
+Exchange rate fluctuations are the single strongest predictor
+of GDP growth across 220 countries from 1970-2021.
